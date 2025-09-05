@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JUMBO Gallery</title>
+    <link rel="stylesheet" href="gallery.css">
+</head>
+
+<body>
+    <audio autoplay loop>
+        <source src="audio.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="index.html" class="navbar-brand">JUMBOO</a>
+        
+        <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+            ☰
+        </button>
+        
+        <ul class="navbar-nav" id="navbarNav">
+            <li><a href="index.html" class="nav-link">Gallery</a></li>
+            <li><a href="letter.html" class="nav-link letter-link">💌 Letter</a></li>
+        </ul>
+    </nav>
+
+    <!-- Gallery Page -->
+    <div class="gallery-page" id="galleryPage">
+        <!-- Header -->
+        <div class="header">
+            <h1>Responsive Image Gallery</h1>
+            <p>A beautiful collection of memories</p>
+        </div>
+
+        <!-- Photo Grid -->
+        <div class="row">
+            <div class="column">
+                <div class="img-hover-zoom">
+                    <img src="img1.jpg" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="img5.jpg" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="img9.jpg" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="img13.jpg" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="img17.jpg" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="img21.jpg" style="width:100%" alt="">
+                </div>
+            </div>
+
+            <div class="column">
+                <div class="img-hover-zoom">
+                    <img src="img2.jpg" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="img6.jpg" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="img10.jpg" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="img14.jpg" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="img18.jpg" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="img22.jpg" style="width:100%" alt="">
+                </div>
+            </div>
+
+            <div class="column">
+                <div class="img-hover-zoom">
+                    <img src="img3.jpg" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="img7.jpg" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="img11.jpg" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="img15.jpg" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="img19.jpg" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="img23.jpg" style="width:100%" alt="">
+                </div>
+            </div>
+
+            <div class="column">
+                <div class="img-hover-zoom">
+                    <img src="img4.jpg" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="img8.jpg" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="img12.jpg" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="img16.jpg" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="img20.jpg" style="width:100%" alt="">
+                </div>
+                <div class="img-hover-zoom">
+                    <img src="img24.jpg" style="width:100%" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleMobileMenu() {
+            const nav = document.getElementById('navbarNav');
+            nav.classList.toggle('active');
+        }
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const nav = document.getElementById('navbarNav');
+            const btn = document.querySelector('.mobile-menu-btn');
+            
+            if (!nav.contains(event.target) && !btn.contains(event.target)) {
+                nav.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>
